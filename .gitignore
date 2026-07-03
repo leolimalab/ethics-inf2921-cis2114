@@ -2,3 +2,6 @@
 report/build/
 ~report/build/main.pdf
 .env
+
+# macOS
+.DS_Store
