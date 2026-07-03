@@ -1,0 +1,23 @@
+[project]
+name = "guia-rapido-interface"
+version = "0.1.0"
+description = "Backend da interface web para RAG auditável de guias de saúde"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "google-genai",
+    "langchain",
+    "langchain-google-genai",
+    "langchain-chroma",
+    "chromadb",
+    "pypdf",
+    "pymupdf",
+    "python-dotenv",
+    "pydantic",
+    "python-multipart",
+]
+
+[tool.uv]
+package = false
